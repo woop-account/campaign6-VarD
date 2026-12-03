@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baby Growth Tracker – Win rewards worth ₹12,500 | WOOP</title>
+<meta name="description" content="Upload a photo of your baby, check if they're growing on track, and stand a chance to win rewards worth ₹12,500 in WOOP's monthly lucky draw.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --dark-purple:#481540;
+  --purple:#5A0A56;
+  --pink:#DA1F72;
+  --cream:#FFF3EB;
+  --yellow:#FCCC2A;
+  --grad:linear-gradient(90deg,#5A0A56,#DA1F72);
+  --head:'Montserrat',system-ui,sans-serif;
+  --body:'Open Sans',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+img{height:auto;max-width:100%}
+body{margin:0;background:var(--cream);color:#000;font-family:var(--body)}
+.page{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+.pad{padding-left:16px;padding-right:16px}
+
+/* header */
+header{padding-top:10px;padding-bottom:10px}
+.logo{display:block;width:120px;height:auto}
+
+/* layout: stacked on mobile */
+main{flex:1 1 auto;display:grid;grid-template-columns:minmax(0,1fr);gap:10px;padding-bottom:12px;align-items:stretch}
+.panel{border-radius:20px;padding:14px;display:flex;flex-direction:column;gap:10px;justify-content:center}
+.panel-a{background:var(--grad)}
+.panel-b{background:#fff}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 104px;gap:12px;align-items:center}
+h1{margin:0;font-family:var(--head);font-size:26px;line-height:1.12;font-weight:800;color:#fff}
+h1 mark{background:var(--yellow);color:var(--dark-purple);padding:0 8px;border-radius:8px;white-space:nowrap}
+.hero img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:16px;border:3px solid #fff}
+
+.rows{background:#fff;border-radius:16px;padding:12px;display:flex;flex-direction:column;gap:6px}
+.row{display:flex;align-items:center;gap:14px;padding:8px 10px;border-radius:12px;background:var(--cream)}
+.row svg{flex:none}
+.row b{display:block;font-family:var(--head);font-size:16px;line-height:1.25;font-weight:700;color:var(--dark-purple)}
+.row small{display:block;font-size:13px;line-height:1.3}
+
+/* panel B */
+h2{margin:0;font-family:var(--head);font-size:17px;line-height:1.2;font-weight:700;color:var(--dark-purple)}
+.prep-wrap{display:flex;flex-direction:column;gap:10px}
+.prep{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;align-items:center}
+.prep img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px}
+.ticks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;min-width:0}
+.ticks li{display:flex;gap:10px;align-items:center;font-size:13px;line-height:1.3;font-weight:600}
+.ticks svg{flex:none}
+.how{display:flex;flex-direction:column;gap:8px;border-top:2px solid var(--cream);padding-top:12px}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.steps li{display:flex;flex-direction:column;gap:5px;min-width:0}
+.n{width:26px;height:26px;border-radius:999px;background:var(--pink);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--head);font-size:14px;font-weight:700}
+.steps strong{font-family:var(--head);font-size:14px;line-height:1.2;font-weight:700;color:var(--dark-purple)}
+.steps li>span:not(.n){font-size:13px;line-height:1.35}
+
+/* sticky CTA */
+.cta-bar{position:sticky;bottom:0;z-index:5;background:var(--cream);padding-top:8px;padding-bottom:max(8px,env(safe-area-inset-bottom))}
+.cta{display:flex;flex-direction:column;align-items:stretch;gap:6px}
+.note{text-align:center;font-size:12px;line-height:1.4;font-weight:600;color:var(--dark-purple)}
+.note svg{vertical-align:-2px;margin-right:4px}
+.go{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:56px;padding:0 32px;background:var(--grad);color:#fff;font-family:var(--head);font-size:16px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;border-radius:999px}
+.go:hover{color:#fff;filter:brightness(.88)}
+.go:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+
+/* legal */
+.legal{padding-top:4px;padding-bottom:14px;display:flex;flex-direction:column;gap:3px;font-size:10px;line-height:1.35}
+.links{display:flex;flex-wrap:wrap;gap:4px 18px;padding-top:2px;font-size:12px}
+.links a{color:var(--dark-purple);font-weight:700}
+.links a:hover{color:var(--pink)}
+
+/* desktop: two panels side by side, one-screen layout */
+@media (min-width:841px){
+  .pad{padding-left:32px;padding-right:32px}
+  .logo{width:140px}
+  main{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+  .panel{border-radius:24px}
+  .panel-a{padding:28px;gap:16px}
+  .panel-b{padding:24px 28px;gap:14px}
+  .hero{grid-template-columns:minmax(0,1fr) 190px;gap:20px}
+  h1{font-size:42px}
+  .rows{gap:8px}
+  .row{padding:10px 14px}
+  .prep{grid-template-columns:132px minmax(0,1fr);gap:16px}
+  .ticks li{font-size:15px}
+  .cta{flex-direction:row;align-items:center;justify-content:space-between;gap:16px}
+  .note{text-align:left;font-size:14px}
+  .go{width:auto}
+  .legal{font-size:11px}
+}
+/* short desktop screens: trim extras so everything stays above the fold */
+@media (min-width:841px) and (max-height:790px){.steps li>span:not(.n),.ticks li:nth-child(4){display:none}}
+@media (min-width:841px) and (max-height:700px){.ticks li:nth-child(3){display:none}}
+</style>
+</head>
+<body>
+<div class="page">
+
+<header class="pad">
+  <img class="logo" src="assets/woop-logo.png" alt="WOOP – World of Parenting" width="1000" height="386">
+</header>
+
+<main class="pad">
+
+  <section class="panel panel-a">
+    <div class="hero">
+      <h1>Stand a chance to win rewards worth <mark>₹12,500</mark></h1>
+      <img src="assets/parents.png" alt="An Indian mom and dad smiling at a phone together while their baby looks at the camera" width="200" height="200" fetchpriority="high">
+    </div>
+    <div class="rows">
+      <div class="row">
+        <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="#DA1F72"><path d="M9 3 7.2 5H4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3.2L15 3H9z"></path><circle cx="12" cy="12.5" r="4.2" fill="#fff"></circle><circle cx="12" cy="12.5" r="2.3" fill="#DA1F72"></circle></svg>
+        <b>Upload a photo of your baby</b>
+      </div>
+      <div class="row">
+        <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="#DA1F72"><rect x="3" y="12" width="4.5" height="9" rx="1.2"></rect><rect x="9.8" y="7" width="4.5" height="14" rx="1.2"></rect><rect x="16.5" y="3" width="4.5" height="18" rx="1.2"></rect></svg>
+        <div><b>Check if they're growing on track</b><small>Height and weight on a WHO growth chart</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel panel-b">
+    <div class="prep-wrap">
+      <h2>Get ready first (1 minute)</h2>
+      <div class="prep">
+        <img src="assets/photo-guide.jpg" alt="The perfect photo: baby lying flat on a plain white sheet with a card placed beside her" width="1000" height="1327" loading="lazy">
+        <ul class="ticks">
+          <li><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#DA1F72"/><path d="M7 12.5l3.2 3.2L17 8.8" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>Baby lying flat on a plain sheet</li>
+          <li><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#DA1F72"/><path d="M7 12.5l3.2 3.2L17 8.8" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>Head to toes in the photo</li>
+          <li><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#DA1F72"/><path d="M7 12.5l3.2 3.2L17 8.8" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>Any card (debit, metro) beside baby</li>
+          <li><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#DA1F72"/><path d="M7 12.5l3.2 3.2L17 8.8" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>Bright light, phone held straight above</li>
+        </ul>
+      </div>
+    </div>
+    <div class="how">
+      <h2>Then, in the tool: 3 easy steps</h2>
+      <ol class="steps">
+        <li><span class="n" aria-hidden="true">1</span><strong>Tap Continue</strong><span>Accept the terms to begin</span></li>
+        <li><span class="n" aria-hidden="true">2</span><strong>Add photo &amp; details</strong><span>Upload the photo, fill in baby's info</span></li>
+        <li><span class="n" aria-hidden="true">3</span><strong>See your results</strong><span>And you're in the lucky draw!</span></li>
+      </ol>
+    </div>
+  </section>
+
+</main>
+
+<div class="cta-bar pad">
+  <div class="cta">
+    <span class="note">Ideal for babies 0–2 years.<br>
+      <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="#DA1F72"><rect x="3" y="8" width="18" height="4" rx="1"/><rect x="4" y="13" width="16" height="8" rx="1.5"/><rect x="11" y="8" width="2" height="13" fill="#FFF3EB"/><path d="M12 8C10 3 6 4 7 6.5 7.6 8 12 8 12 8zM12 8c2-5 6-4 5-1.5C16.4 8 12 8 12 8z"/></svg><strong>Complete the assessment correctly to be eligible for WOOP's monthly lucky draw.</strong></span>
+    <a id="cta-main" class="go" data-track="BridgeClick" href="https://www.danone.in/growth-tracker/?utm_source=woop5&amp;utm_medium=Whatsapp&amp;utm_campaign=growth-tracker">Start the growth check
+      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</div>
+
+<footer class="legal pad">
+  <span>For parents or guardians aged 18+ in India. Results are an AI-based estimate, not medical advice; please speak to your paediatrician about your baby's growth.</span>
+  <span><strong>Lucky draw:</strong> run by WOOP for parents who complete the check fully and correctly. WOOP alone is responsible for the draw and all rewards; the Growth Tracker provider is not. The tool has its own Terms and Privacy Policy on the next screen.</span>
+  <span class="links"><a href="https://www.woop.world/terms-conditions/" target="_blank" rel="noopener">Woop Terms &amp; Conditions</a><a href="https://www.woop.world/privacy-policy/" target="_blank" rel="noopener">WOOP Privacy Policy</a></span>
+</footer>
+
+</div>
+<!-- TODO: add analytics (GA/GTM/pixel). CTA has id="cta-main" and data-track="BridgeClick". -->
+</body>
+</html>
